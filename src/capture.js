@@ -17,7 +17,7 @@ const seen = new Set(); // in-memory dedupe within a run; job filename dedupes a
 const client = new Client({
   authStrategy: new LocalAuth(),            // session persists in .wwebjs_auth, scan QR once
   puppeteer: {
-    headless: false,
+    headless: true,
     executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
     args: ['--no-sandbox']
   }
