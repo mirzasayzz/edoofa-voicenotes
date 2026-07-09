@@ -1,0 +1,19 @@
+{
+  "name": "edoofa-voicenotes",
+  "version": "1.0.0",
+  "description": "Capture WhatsApp group voice notes, transcribe, summarise, log to Google Sheets",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "capture": "node src/capture.js",
+    "worker": "node src/worker.js",
+    "demo": "node scripts/seed-test.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "google-auth-library": "^9.15.1",
+    "google-spreadsheet": "^4.1.5",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}

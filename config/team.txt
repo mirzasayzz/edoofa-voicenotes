@@ -1,0 +1,6 @@
+# WhatsApp numbers of the Edoofa team (mentors/counsellors), one per line.
+# Digits only, with country code, no + or spaces. Anything not in this list
+# that speaks in a group is treated as the student/parent.
+919812345678
+919811112222
+918800099887
